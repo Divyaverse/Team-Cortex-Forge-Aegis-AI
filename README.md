@@ -118,16 +118,6 @@ Open `http://localhost:3000` and press **`Ctrl + Shift + A`** to trigger a live 
 
 <br />
 
-## Team
-
-| Name | Role | Responsibility |
-|:-----|:-----|:---------------|
-| **Harman Saini** | ML Engineer | Isolation Forest model, feature scaling, adaptive retraining |
-| **Divya Tiwari** | Backend Engineer | Express server, Socket.IO, IP blocking, traffic simulation |
-| **Shrishti Singh** | Frontend Engineer | Next.js dashboard, Three.js visualization, Recharts |
-| **Swapnil Harad** | Presenter | System architecture, demo flow, judge Q&A |
-
-<br />
 
 ---
 
